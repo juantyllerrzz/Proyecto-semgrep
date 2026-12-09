@@ -30,10 +30,8 @@ export class ProductosController {
     return this.productosService.findOne(id);
   }
 
-  @Get('semgrep/:nombre1')
-  Pruebasemgrep(@Param('nombre1') nombre: string){
-  return this.productosService.buscarProductoInseguro(nombre);
-}
+
+
 
 @Post()
   create(

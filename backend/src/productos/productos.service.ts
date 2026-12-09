@@ -16,11 +16,7 @@ export class ProductosService {
     return this.prisma.producto.findMany();
   }
    
-  async buscarProductoInseguro(nombre: string) {
-    return this.prisma.$queryRawUnsafe(
-      `SELECT * FROM "Producto" WHERE nombre = '${nombre}'`
-    );
-  }
+
 
   // Consultar un producto por ID
   async findOne(id: number) {
